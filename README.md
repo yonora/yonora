@@ -1,4 +1,4 @@
-# Hi, I'm Leo Pispis 👋
+# Hi, I'm Leonora Pispis 👋
 
 **Software & Systems Engineer | Philippines**
 
