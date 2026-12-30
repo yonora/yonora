@@ -47,5 +47,4 @@ Central Luzon State University | Cum Laude
 ### Connect
 
 - Portfolio: https://imleo.netlify.app/
-- GitHub: https://github.com/yonora
-- Email: pispisleonora29@gmail.com
+- Email: leonoraxpispis@gmail.com
