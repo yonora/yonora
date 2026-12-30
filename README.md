@@ -11,7 +11,6 @@ My experience includes application development, backend services, database manag
 - **Languages:** JavaScript, TypeScript, PHP
 - **Frontend:** React, Next.js, Tailwind CSS
 - **Backend:** Node.js, Laravel, REST APIs
-- **Desktop Development:** Tauri
 - **Databases:** PostgreSQL, MySQL, SQLite, MongoDB
 - **Familiarity:** Rust, Python, Flask
 - **Tools & Platforms:** Git, GitHub, Supabase, Firebase
